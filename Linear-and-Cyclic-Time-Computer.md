@@ -29,7 +29,7 @@ class TimeMeasure():
         self.precondition = precondition
         self.firstTo = firstTo
 ```
-**For a linear example we will have:**
+**In this Linear example, we want to calculate how much time has passed between the apparition of 'In progress' to the last 'Closed'**
 ``` python
 countStateTime_A = DataObjectState('lifecycle_transition == "In Progress"')
 countConditionTime_A = TimeInstantCondition(countStateTime_A)
@@ -60,7 +60,7 @@ case_concept_name
 Name: data, Length: 4904, dtype: timedelta64[ns]
 ```
 
-**For a Cyclic example we will have:**
+**In this Cyclic example, we want to calculate the average time of the apparitions of pairs 'In Progress' - 'Awaiting Assignment' along all Ids:**
 
 ``` python
 countStateTime_A = DataObjectState('lifecycle_transition == "In Progress"')
