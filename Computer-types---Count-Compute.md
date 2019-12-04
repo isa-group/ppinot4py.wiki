@@ -1,13 +1,8 @@
-### We will have 5 different computersin our program:
+### Count Compute Specifications:
 
-* **1.- Count Compute:**
-``` python
-countCompute(dataframe, condition, id_case)
-```
-Will receive the dataframe with the loaded Log, a count measure and an optional _id_case_ that reffer to the name of the ID column in our dataset, by deafult is _'case_concept_name'_
+In Count Computer we will need to define a Count Measure variable.
 
-* **1.1.- Count Measure:**
-A count measure is composed of an unique attribute "When" that can be a String or a TimeInstantCondition
+A count measure is composed of an unique attribute "When" that can be a String or a TimeInstantCondition and refers to the condition we want to evaluate.
 ``` python
 class CountMeasure():
 
@@ -15,6 +10,7 @@ class CountMeasure():
         self.when = when
 ```
 With this computer we will be abble to count how many times occurs in each ID of our dataframe the condition.
+
 Example: For a certain dataset and the following condition:
 
 ``` python
