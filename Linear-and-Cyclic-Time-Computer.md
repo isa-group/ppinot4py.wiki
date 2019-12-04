@@ -2,19 +2,19 @@ In the Time Computer we define a Time Measure variable:
 
 A Time Measure is composed of 6 attributes:
 
-* fromCondition: The starter condition where we want to count we will reffer to it as '_A_', it can be a TimeInstantCondition, a Series or a String
-* toCondition: The final condition, we will refer to ir as '_B_' it can be a TimeInstantCondition, a Series or a String
-* timeMeasureType: Linear or Cyclic. By defect is Linear
-  * Linear: Count the time elapsed between _A_ and _B_
-  * Cyclic: Count the time elapsed between all the aparitions of pairs of _A_ and _B_
-* singleInstanceAggFunction: Type of operation we want to apply to our data, it only works with Cyclic Measure. By defect is SUM. There are 5 tipes of operations:
-  * SUM: The sum of all _A_ to _B_ apparitions
-  * MIN: Max time value between the _A_ to _B_ pairs
-  * MAX: Min time value between the _A_ to _B_ pairs
-  * AVG: The average of all _A_ to _B_ apparitions
-  * GROUPBY: Raw grouped dataframe with no operation applied
-* firstTo: Only works with Linear measure, indicate if we want to take the first appareance of 'B' condition or the last. By defect is False
-* precondition: Condition applied before the calculation of A and B appareances.
+* **fromCondition:** The starter condition where we want to count we will reffer to it as '_A_', it can be a TimeInstantCondition, a Series or a String
+* **toCondition:** The final condition, we will refer to ir as '_B_' it can be a TimeInstantCondition, a Series or a String
+* **timeMeasureType:** Linear or Cyclic. By defect is Linear
+  * **Linear:** Count the time elapsed between _A_ and _B_
+  * **Cyclic:** Count the time elapsed between all the aparitions of pairs of _A_ and _B_
+* **singleInstanceAggFunction:** Type of operation we want to apply to our data, it only works with Cyclic Measure. By defect is SUM. There are 5 tipes of operations:
+  * **SUM:** The sum of all _A_ to _B_ apparitions
+  * **MIN:** Minimum time value between the _A_ to _B_ pairs
+  * **MAX:** Maximum time value between the _A_ to _B_ pairs
+  * **AVG:** The average of all _A_ to _B_ apparitions
+  * **GROUPBY:** Raw grouped dataframe with no operation applied
+* **firstTo:** Only works with Linear measure, indicate if we want to take the first appareance of 'B' condition or the last. By defect is False
+* **precondition:** Condition applied before the calculation of A and B appareances.
 ``` python
 class TimeMeasure():
 
